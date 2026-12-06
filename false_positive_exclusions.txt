@@ -1,4 +1,3 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
@@ -14,11 +13,9 @@ Hashnode
 Hubski
 Instapaper
 Linktree
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -27,6 +24,7 @@ RocketTube
 Scribd
 Shelf
 SlideShare
+Snapchat
 Spotify
 TryHackMe
 Velomania
@@ -36,7 +34,6 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
