@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
 Championat
 Chatujme.cz
 Codolio
@@ -16,10 +15,11 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -45,5 +45,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
 xHamster
