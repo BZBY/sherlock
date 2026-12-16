@@ -1,8 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -13,6 +15,7 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Linktree
 Memrise
 ObservableHQ
@@ -30,7 +33,9 @@ Spotify
 Trakt
 TryHackMe
 Velomania
+Venmo
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
