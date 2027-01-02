@@ -3,10 +3,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 DMOJ
 DeviantArt
@@ -36,7 +34,6 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
